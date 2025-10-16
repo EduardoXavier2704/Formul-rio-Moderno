@@ -1,0 +1,71 @@
+body {
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* Definir fontes de texto*/
+	background-color:#f4f4f4; /* Cor de fundo */
+	margin:0; /* Sem Bordas */
+	display: flex; /* Organizar ao lado */
+	justify-content: center; /* Alinhar na horizontal */
+	align-items: center; /* Alinhar na vertical */
+	height: auto; /* Determinar o elemento para que não fique fixo na tela quando scrollar */
+}
+
+.container {
+	background-color: #fff; /* Cor de fundo */
+	border-radius: 8px; /* Arredondar as bordas */
+	box-shadow: 0 0 10px #000; /* Adicionar sombras ao elemento */
+	padding: 30px; /* Bordas na parte interior */
+	width: 500px; /* Largura */
+}
+
+h1 {
+    text-align: center; /* Alinhar o texto no centro */
+    color: #333; /* Definir cor do título */
+    margin-bottom: 20px; /* Define margem de espaço do texto */
+}
+
+.form-group {
+    margin-bottom: 20px; /* Espaçamento abaixo do bloco de texto */
+}
+
+label {
+    display: block; /* Ocupa o espaço como bloco */
+    font-size: 16px; /* Tamanho do texto */
+    font-weight: bold; /* Textos em Negrito */
+    color: #555; /* Cor do título dos dados */
+    margin-bottom: 5px; /* Espaçamento abaixo do texto */
+}
+
+input[type="text"], /* Define o text para customizar*/
+input[type="email"], /* Define email para customizar*/
+input[type="password"], /* Define senha para customizar*/
+textarea {
+    width: 100%; /* Largura */
+    padding: 12px; /* Espaçamento interno */
+    border: 1px solid #ddd; /* Define tamanho, solidez e cor da borda */
+    border-radius: 4px; /* Arredonda as bordas */
+    font-size: 16px; /* Tamanho da fonte do texto */
+    color: #333; /* Cor do bloco de texto */ 
+    box-sizing: border-box; /* Tamanho do box é o tamanho da borda */
+    margin-top: 5px; /* margin externa */
+}
+
+textarea {
+    resize: vertical; 
+}
+
+button {
+    background-color: #ff0; /* Cor de fundo do botão */
+    color: #000; /* Cor do texto do botão */
+    padding: 14px 20px; /* Altura e largura do botão */
+    border: none; /* Sem borda */
+    border-radius: 4px; /* Arredonda as bordas */
+    cursor: pointer; /* O cursor fica em formato de clique quando passa  por cima do botão */
+    font-size: 18px; /* Tamanho da fonte do texto */
+    font-weight: bold; /* Texto do botão em Negrito */
+    transition: background-color 0.3s ease; /* Define tempo de mudança de cor quando o cursor passar por cima do botão */
+    width: 100%; /* Largura */
+}
+
+button:hover {
+    background-color: #000; /* Cor de fundo do botão muda quando o cursor passa por cima */
+    color: #fff; /* O texto do botão fica branco quando o cursor passa por cima */
+}

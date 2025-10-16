@@ -1,0 +1,49 @@
+<!DOCTYPE html><!--definição do html5-->
+<html lang="pt-BR"><!--define o idioma como português do Brasil-->
+<head><!--Cabeça do código-->
+	<meta charset="UTF-8">
+	<meta name="viewport"
+	content="width=device-width, initial-scale=1.0">
+	<title>Formulário Moderno</title>
+	<link rel="stylesheet" href="estilo.css">
+</head>
+<body><!--Início da área visível do usuário-->
+	<div class="container"><!--Início do container do formulário-->
+		<form id="meuFormulario"><!--Início do formulário-->
+			<h1>Entre em Contato</h1>
+			<div class="form-group"> <!--Classes dos Dados do usuário no formulário-->
+				<label for="nome">Nome:</label>
+				<input type="text" id="nome" name="nome" placeholder="Seu Nome" required>
+			</div>
+			<div class="form-group"> <!--Classes dos Dados do usuário no formulário-->
+				<label for="nome">Email:</label>
+				<input type="email" id="email" name="email" placeholder="seuemail@gmail.com" required>
+			</div>
+			<div class="form-group"> <!--Classes dos Dados do usuário no formulário-->
+				<label for="senha">Senha:</label>
+				<input type="password" id="senha" name="senha" placeholder="Sua Senha" required>
+			</div>
+			<div class="form-group"> <!--Classes das questões no formulário-->
+				<label for="text">1- Qual a sua expectativa profissional para daqui a 5 anos?</label>
+				<textarea id="question01" name="question01" rows="2" placeholder="Sua resposta"></textarea>
+			</div>
+			<div class="form-group"> <!--Classes das questões no formulário-->
+				<label for="text">2- Quais ações concretas você está realizando para isso?</label>
+				<textarea id="question02" name="question02" rows="2" placeholder="Sua resposta"></textarea>
+			</div>
+			<div class="form-group"> <!--Classes das questões no formulário-->
+				<label for="text">3- Você está utilizando o seu esforço da melhor forma?</label>
+				<textarea id="question03" name="question03" rows="2" placeholder="Sua resposta"></textarea>
+			</div>
+			<div class="form-group"> <!--Classes das questões no formulário-->
+				<label for="text">4- No que você pode melhorar?</label>
+				<textarea id="question04" name="question04" rows="2" placeholder="Sua resposta"></textarea>
+			</div>
+			<div class="form-group"> <!--Classes de mensagem do usuário-->
+				<label for="mensagem">Mensagem:</label>
+				<textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem"></textarea>
+			</div>
+			<button type="submit">Enviar</button> <!--Enviar dados no botão Enviar-->
+		</form>
+	</div>
+</body>
